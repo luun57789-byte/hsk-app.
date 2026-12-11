@@ -146,3 +146,12 @@ textarea:focus { border-color: var(--accent); }
 .lyric.now ruby.sung rt { color: var(--accent); }
 .word-pop { bottom: 84px; max-width: 420px; margin: 0 auto; right: 12px; }
 @media (min-width: 760px) { .word-pop { left: auto; right: 24px; bottom: 24px; width: 380px; } }
+
+/* course */
+.lesson-dot { width: 26px; height: 26px; border-radius: 999px; border: 1.5px solid var(--line); display: inline-flex; align-items: center;
+  justify-content: center; flex-shrink: 0; font-weight: 700; color: #fff; font-size: 0.85rem; }
+.lesson-dot[data-done] { background: var(--t3); border-color: var(--t3); }
+.sentence.now { background: var(--accent-soft); border-radius: 12px; }
+.write-box { background: var(--card-solid); border: 1.5px dashed var(--muted); border-radius: 16px;
+  background-image: linear-gradient(var(--line), var(--line)), linear-gradient(var(--line), var(--line));
+  background-size: 100% 1px, 1px 100%; background-position: center; background-repeat: no-repeat; }

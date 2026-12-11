@@ -9,6 +9,7 @@ import Background from "./Background";
 const tabs = [
   ["/", "Tra từ", "search"],
   ["/hsk/", "Lộ trình", "path"],
+  ["/course/", "Khóa học", "course"],
   ["/learn/", "Học", "book"],
   ["/flashcards/", "Bộ thẻ", "cards"],
   ["/practice/", "Luyện tập", "practice"],

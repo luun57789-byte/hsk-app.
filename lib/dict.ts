@@ -157,6 +157,19 @@ export function speak(text: string) {
   window.speechSynthesis.speak(u);
 }
 
+/** Speak and wait until done (for reading several sentences in a row). Resolves early if speech is unavailable. */
+export function speakAsync(text: string, rate = 0.8): Promise<void> {
+  return new Promise((done) => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) return done();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "zh-CN";
+    u.rate = rate;
+    u.onend = () => done();
+    u.onerror = () => done();
+    window.speechSynthesis.speak(u);
+  });
+}
+
 export type Example = [zh: string, pinyin: string, vi: string];
 let exCache: Promise<Example[]> | null = null;
 /** Example sentences that contain the word, shortest first. */

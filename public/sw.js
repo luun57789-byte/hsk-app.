@@ -1,5 +1,5 @@
 // Offline support: network first for pages, cache first for dictionary data.
-const CACHE = "hsk-v2";
+const CACHE = "hsk-v3";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => {
   e.waitUntil(
