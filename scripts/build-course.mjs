@@ -10,6 +10,9 @@
 //                                          lines after it are its explanation,
 //                                          lines "zh | pinyin | vi" its examples
 //   > speaker | zh | pinyin | vi           a line of the reading dialogue
+//                                          (speaker "Đọc": a reading passage)
+//   ? vi | zh | pinyin                     a sentence to translate into Chinese
+//   % zh | pinyin | vi                     a question to answer aloud
 import fs from "node:fs";
 import { createRequire } from "node:module";
 
@@ -30,7 +33,7 @@ lines.forEach((raw, n) => {
   } else if (line.startsWith("## ")) {
     const [id, name, title] = cells(line.slice(3));
     if (!chapters.length || !id || !name || !title) fail(n, "bad lesson");
-    lesson = { id, name, title, vocab: [], grammar: [], dialog: [] };
+    lesson = { id, name, title, vocab: [], grammar: [], dialog: [], translate: [], ask: [] };
     chapters.at(-1).lessons.push(lesson);
     point = null;
   } else if (!lesson) {
@@ -50,6 +53,11 @@ lines.forEach((raw, n) => {
     if (d.length !== 4 || d.some((x) => !x)) fail(n, "bad dialogue line");
     lesson.dialog.push(d);
     point = null;
+  } else if (line.startsWith("? ") || line.startsWith("% ")) {
+    const x = cells(line.slice(2));
+    if (x.length !== 3 || x.some((c) => !c)) fail(n, "bad exercise");
+    lesson[line[0] === "?" ? "translate" : "ask"].push(x);
+    point = null;
   } else if (point) {
     if (line.includes(" | ")) {
       const x = cells(line);
@@ -66,11 +74,46 @@ lines.forEach((raw, n) => {
 
 for (const c of chapters)
   for (const l of c.lessons) {
-    if (!l.vocab.length && !l.dialog.length) throw new Error(`course.txt: lesson ${l.id} is empty`);
+    if (!l.vocab.length && !l.dialog.length && !l.translate.length) throw new Error(`course.txt: lesson ${l.id} is empty`);
     for (const g of l.grammar) if (!g.examples.length) throw new Error(`course.txt: "${g.title}" has no example`);
   }
 const ids = chapters.flatMap((c) => c.lessons.map((l) => l.id));
 if (new Set(ids).size !== ids.length) throw new Error("course.txt: duplicate lesson id");
+
+// Hán Việt reading of each word (5th field), from its traditional form and pinyin.
+const hv = JSON.parse(fs.readFileSync("public/data/hanviet.json", "utf8"));
+const trad = new Map();
+for (const f of ["public/data/dict.json", "public/data/cedict.json"])
+  for (const r of JSON.parse(fs.readFileSync(f, "utf8"))) {
+    const k = r[0] + "|" + r[2].toLowerCase().replace(/\s+/g, "");
+    if (!trad.has(k)) trad.set(k, r[1]);
+    if (!trad.has(r[0])) trad.set(r[0], r[1]);
+  }
+const TONES = [[/[āēīōūǖ]/, "1"], [/[áéíóúǘ]/, "2"], [/[ǎěǐǒǔǚ]/, "3"], [/[àèìòùǜ]/, "4"]];
+const numeric = (syl) => {
+  const t = syl.toLowerCase();
+  return t.normalize("NFD").replace(/ü/g, "v").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z]/g, "") + (TONES.find(([re]) => re.test(t))?.[1] ?? "5");
+};
+// split pinyin into syllables ("zhōngguó" -> zhōng guó)
+const sylls = (p) => p.toLowerCase().replace(/[^a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü' ]/g, " ")
+  .match(/(?:[bpmfdtnlgkhjqxrzcsyw]|zh|ch|sh)?[aāáǎàeēéěèiīíǐìoōóǒòuūúǔùüǖǘǚǜ]+(?:ng|n(?![aāáǎàeēéěèiīíǐìoōóǒòuūúǔùüǖǘǚǜ])|r(?![aāáǎàeēéěèiīíǐìoōóǒòuūúǔùüǖǘǚǜ]))?/g) || [];
+function hanViet(w, p) {
+  const chars = [...w];
+  if (!chars.every((c) => /\p{Script=Han}/u.test(c))) return "";
+  const t = [...(trad.get(w + "|" + p.toLowerCase().replace(/\s+/g, "")) || trad.get(w) || chars.map((c) => trad.get(c) || c).join(""))];
+  const syl = sylls(p).map(numeric);
+  const out = [];
+  for (let i = 0; i < chars.length; i++) {
+    const row = hv[t[i]] || hv[chars[i]];
+    if (!row) return "";
+    const opts = row.split(";").map((x) => x.split("="));
+    const want = syl.length === chars.length ? syl[i] : "";
+    const hit = opts.find(([k]) => k === want) || opts.find(([k]) => want && k.slice(0, -1) === want.slice(0, -1)) || opts.find(([k]) => k === "*") || opts[0];
+    out.push(hit[1]);
+  }
+  return out.join(" ");
+}
+for (const c of chapters) for (const l of c.lessons) for (const v of l.vocab) v.push(hanViet(v[0], v[1]));
 
 fs.writeFileSync("public/data/course.json", JSON.stringify({ chapters }));
 

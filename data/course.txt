@@ -195,6 +195,45 @@ Hỏi số lượng lớn, giá tiền, số điện thoại.
 > A | 这是你家的照片吗？ | Zhè shì nǐ jiā de zhàopiàn ma? | Đây là ảnh gia đình bạn à?
 > B | 是的。我们做朋友吧！ | Shì de. Wǒmen zuò péngyou ba! | Đúng vậy. Chúng mình làm bạn nhé!
 
+## lt1 | Luyện tập chặng 1 | Gia đình, nghề nghiệp, chào hỏi
+@ 爸爸 | bàba | Danh từ | Bố
+@ 妈妈 | māma | Danh từ | Mẹ
+@ 哥哥 | gēge | Danh từ | Anh trai
+@ 姐姐 | jiějie | Danh từ | Chị gái
+@ 弟弟 | dìdi | Danh từ | Em trai
+@ 妹妹 | mèimei | Danh từ | Em gái
+@ 和 | hé | Liên từ | Và
+@ 做 | zuò | Động từ | Làm
+@ 工作 | gōngzuò | Động từ, danh từ | Làm việc; công việc
+@ 大夫 | dàifu | Danh từ | Bác sĩ
+@ 全 | quán | Tính từ | Toàn bộ, cả
+@ 大家 | dàjiā | Đại từ | Mọi người
+@ 早上 | zǎoshang | Danh từ | Buổi sáng
+@ 中午 | zhōngwǔ | Danh từ | Buổi trưa
+@ 下午 | xiàwǔ | Danh từ | Buổi chiều
+@ 晚上 | wǎnshang | Danh từ | Buổi tối
+@ 哈喽 | hālóu | Thán từ | Hello (chào thân mật)
+@ 嗨 | hāi | Thán từ | Hi (chào thân mật)
+@ 手机 | shǒujī | Danh từ | Điện thoại di động
+@ 书包 | shūbāo | Danh từ | Cặp sách
+@ 口红 | kǒuhóng | Danh từ | Son môi
+> Đọc | 大家好！我叫家明，我是越南人。 | Dàjiā hǎo! Wǒ jiào Jiāmíng, wǒ shì Yuènán rén. | Chào mọi người! Tôi tên là Gia Minh, tôi là người Việt Nam.
+> Đọc | 我家有五口人：爸爸、妈妈、哥哥、妹妹和我。 | Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, mèimei hé wǒ. | Nhà tôi có năm người: bố, mẹ, anh trai, em gái và tôi.
+> Đọc | 我爸爸是大夫，妈妈是老师，哥哥在公司工作。 | Wǒ bàba shì dàifu, māma shì lǎoshī, gēge zài gōngsī gōngzuò. | Bố tôi là bác sĩ, mẹ là giáo viên, anh trai làm việc ở công ty.
+> Đọc | 我和妹妹都是学生，我们都学习汉语。 | Wǒ hé mèimei dōu shì xuésheng, wǒmen dōu xuéxí Hànyǔ. | Tôi và em gái đều là học sinh, chúng tôi đều học tiếng Trung.
+> Đọc | 这是我的书包，书包里有三本书和两支笔。 | Zhè shì wǒ de shūbāo, shūbāo li yǒu sān běn shū hé liǎng zhī bǐ. | Đây là cặp sách của tôi, trong cặp có ba quyển sách và hai cây bút.
+? Lớp học của chúng tôi có rất nhiều học sinh. | 我们班有很多学生。 | Wǒmen bān yǒu hěn duō xuésheng.
+? Bạn thích xem phim của nước nào? | 你喜欢看哪国的电影？ | Nǐ xǐhuan kàn nǎ guó de diànyǐng?
+? Các bạn học của chị gái tôi đều rất thích học tiếng Trung. | 我姐姐的同学都很喜欢学习汉语。 | Wǒ jiějie de tóngxué dōu hěn xǐhuan xuéxí Hànyǔ.
+? Bố tôi là bác sĩ, mẹ tôi không đi làm. | 我爸爸是大夫，我妈妈不工作。 | Wǒ bàba shì dàifu, wǒ māma bù gōngzuò.
+? Đây là sách của ai? — Đây là sách của thầy giáo. | 这是谁的书？——这是老师的书。 | Zhè shì shéi de shū? — Zhè shì lǎoshī de shū.
+? Tôi có một người bạn Nhật Bản rất xinh. | 我有一个很漂亮的日本朋友。 | Wǒ yǒu yí ge hěn piàoliang de Rìběn péngyou.
+% 你叫什么名字？ | Nǐ jiào shénme míngzi? | Bạn tên là gì?
+% 你是哪国人？ | Nǐ shì nǎ guó rén? | Bạn là người nước nào?
+% 你家有几口人？都有谁？ | Nǐ jiā yǒu jǐ kǒu rén? Dōu yǒu shéi? | Nhà bạn có mấy người? Gồm những ai?
+% 你爸爸妈妈做什么工作？ | Nǐ bàba māma zuò shénme gōngzuò? | Bố mẹ bạn làm nghề gì?
+% 你的书包里有什么？ | Nǐ de shūbāo li yǒu shénme? | Trong cặp sách của bạn có gì?
+
 === 2 | Ngày tháng, giờ giấc, vị trí
 
 ## b11 | Buổi 11 | 祝你生日快乐！
@@ -503,6 +542,35 @@ Miêu tả ở chỗ nào đó có cái gì.
 > A | 我家在学校旁边，银行的前边。 | Wǒ jiā zài xuéxiào pángbiān, yínháng de qiánbian. | Nhà mình ở cạnh trường, phía trước ngân hàng.
 > B | 明天晚上几点？我去你家。 | Míngtiān wǎnshang jǐ diǎn? Wǒ qù nǐ jiā. | Tối mai mấy giờ? Mình đến nhà bạn.
 > A | 七点半。不用送礼物！ | Qī diǎn bàn. Búyòng sòng lǐwù! | 7 giờ rưỡi. Không cần tặng quà đâu!
+
+## lt2 | Luyện tập chặng 2 | Lịch trình một ngày, nơi ở
+@ 上午 | shàngwǔ | Danh từ | Buổi sáng (trước trưa)
+@ 上课 | shàngkè | Động từ | Vào học, lên lớp
+@ 下课 | xiàkè | Động từ | Tan học
+@ 睡 | shuì | Động từ | Ngủ
+@ 书店 | shūdiàn | Danh từ | Hiệu sách
+@ 东边 | dōngbian | Danh từ | Phía Đông
+@ 西边 | xībian | Danh từ | Phía Tây
+@ 对面 | duìmiàn | Danh từ | Đối diện
+@ 去年 | qùnián | Danh từ | Năm ngoái
+@ 卫生间 | wèishēngjiān | Danh từ | Phòng vệ sinh
+> Đọc | 我每天早上六点半起床，七点吃早饭。 | Wǒ měitiān zǎoshang liù diǎn bàn qǐchuáng, qī diǎn chī zǎofàn. | Mỗi ngày tôi dậy lúc 6 giờ rưỡi, 7 giờ ăn sáng.
+> Đọc | 我八点上班，中午十二点吃午饭。 | Wǒ bā diǎn shàngbān, zhōngwǔ shí'èr diǎn chī wǔfàn. | Tôi đi làm lúc 8 giờ, 12 giờ trưa ăn cơm trưa.
+> Đọc | 下午五点下班，晚上七点到九点学习汉语。 | Xiàwǔ wǔ diǎn xiàbān, wǎnshang qī diǎn dào jiǔ diǎn xuéxí Hànyǔ. | 5 giờ chiều tan làm, tối từ 7 giờ đến 9 giờ học tiếng Trung.
+> Đọc | 我家在银行的旁边，银行的东边有一家书店。 | Wǒ jiā zài yínháng de pángbiān, yínháng de dōngbian yǒu yì jiā shūdiàn. | Nhà tôi ở cạnh ngân hàng, phía đông ngân hàng có một hiệu sách.
+> Đọc | 我的房间不大，里边有一张床、一张桌子和两把椅子。 | Wǒ de fángjiān bú dà, lǐbian yǒu yì zhāng chuáng, yì zhāng zhuōzi hé liǎng bǎ yǐzi. | Phòng tôi không to, bên trong có một cái giường, một cái bàn và hai cái ghế.
+> Đọc | 墙上有一张越南地图。我晚上十一点睡觉。 | Qiáng shang yǒu yì zhāng Yuènán dìtú. Wǒ wǎnshang shíyī diǎn shuìjiào. | Trên tường có một tấm bản đồ Việt Nam. Tôi đi ngủ lúc 11 giờ tối.
+? Anni rất vui. | 安妮很高兴。 | Ānnī hěn gāoxìng.
+? Bạn tốt quá! | 你太好了！ | Nǐ tài hǎo le!
+? Tôi thích quyển sách này nhất. | 我最喜欢这本书。 | Wǒ zuì xǐhuan zhè běn shū.
+? Quyển sách này hơi nhỏ. | 这本书有点儿小。 | Zhè běn shū yǒudiǎnr xiǎo.
+? Cảm ơn món quà của bạn, tôi rất thích. | 谢谢你的礼物，我很喜欢。 | Xièxie nǐ de lǐwù, wǒ hěn xǐhuan.
+? Mấy giờ bạn tan học? — 4 giờ kém 10. | 你几点下课？——差十分四点。 | Nǐ jǐ diǎn xiàkè? — Chà shí fēn sì diǎn.
+% 你家里有几个房间？ | Nǐ jiā li yǒu jǐ ge fángjiān? | Nhà bạn có mấy phòng?
+% 你家墙上有越南地图吗？ | Nǐ jiā qiáng shang yǒu Yuènán dìtú ma? | Trên tường nhà bạn có bản đồ Việt Nam không?
+% 你家左边有什么？ | Nǐ jiā zuǒbian yǒu shénme? | Bên trái nhà bạn có gì?
+% 你住在哪儿？你的房子有几楼？ | Nǐ zhù zài nǎr? Nǐ de fángzi yǒu jǐ lóu? | Bạn sống ở đâu? Nhà bạn có mấy tầng?
+% 你每天几点起床？几点睡觉？ | Nǐ měitiān jǐ diǎn qǐchuáng? Jǐ diǎn shuìjiào? | Mỗi ngày bạn dậy lúc mấy giờ? Ngủ lúc mấy giờ?
 
 === 3 | Ăn uống, mua sắm, đi lại, tuổi tác
 
@@ -881,6 +949,42 @@ Kiểu 1: V2 là mục đích của V1 (去超市买东西). Kiểu 2: V1 là c�
 > B | 给你二十块。 | Gěi nǐ èrshí kuài. | Gửi chị 20 tệ.
 > A | 找您一块。欢迎再来！ | Zhǎo nín yí kuài. Huānyíng zài lái! | Thối anh 1 tệ. Hẹn gặp lại!
 
+## lt3 | Luyện tập chặng 3 | Món ăn, đi chơi, tuổi tác
+@ 面包 | miànbāo | Danh từ | Bánh mì
+@ 不行 | bùxíng | Động từ | Không được
+@ 明年 | míngnián | Danh từ | Năm sau
+@ 去年 | qùnián | Danh từ | Năm ngoái
+@ 牛肉 | niúròu | Danh từ | Thịt bò
+@ 猪肉 | zhūròu | Danh từ | Thịt lợn
+@ 鸡肉 | jīròu | Danh từ | Thịt gà
+@ 蔬菜 | shūcài | Danh từ | Rau
+@ 汤 | tāng | Danh từ | Canh
+@ 鸡蛋汤 | jīdàntāng | Danh từ | Canh trứng
+@ 酸辣汤 | suānlàtāng | Danh từ | Canh chua cay
+@ 白酒 | báijiǔ | Danh từ | Rượu trắng
+@ 可乐 | kělè | Danh từ | Coca
+@ 主食 | zhǔshí | Danh từ | Món chính (cơm, mì…)
+@ 长城 | Chángchéng | Danh từ | Vạn Lý Trường Thành
+@ 故宫 | Gùgōng | Danh từ | Cố Cung
+@ 颐和园 | Yíhéyuán | Danh từ | Di Hòa Viên
+> A | 明天是周末，我们去长城玩儿，好吗？ | Míngtiān shì zhōumò, wǒmen qù Chángchéng wánr, hǎo ma? | Mai là cuối tuần, mình đi Vạn Lý Trường Thành chơi nhé?
+> B | 太好了！我们怎么去？坐公共汽车还是打的？ | Tài hǎo le! Wǒmen zěnme qù? Zuò gōnggòng qìchē háishi dǎdī? | Tuyệt quá! Mình đi bằng gì? Xe buýt hay taxi?
+> A | 打的太贵了，坐公共汽车吧。 | Dǎdī tài guì le, zuò gōnggòng qìchē ba. | Taxi đắt quá, đi xe buýt đi.
+> B | 好。我们几点出发？ | Hǎo. Wǒmen jǐ diǎn chūfā? | Được. Mấy giờ mình xuất phát?
+> A | 早上八点，我去你宿舍找你。 | Zǎoshang bā diǎn, wǒ qù nǐ sùshè zhǎo nǐ. | 8 giờ sáng, mình đến ký túc xá tìm bạn.
+> B | 没问题。中午我们吃饺子吧！ | Méi wèntí. Zhōngwǔ wǒmen chī jiǎozi ba! | Không vấn đề gì. Trưa mình ăn sủi cảo nhé!
+? Bạn uống trà hay cà phê? | 你喝茶还是喝咖啡？ | Nǐ hē chá háishi hē kāfēi?
+? Ở đây có mì không? — Không có. | 这儿有没有面条？——没有。 | Zhèr yǒu méiyǒu miàntiáo? — Méiyǒu.
+? Táo bao nhiêu tiền một cân? | 苹果多少钱一斤？ | Píngguǒ duōshao qián yì jīn?
+? Em trai bạn cao thật, có 1m85 không? | 你弟弟个子真高，有一米八五吧？ | Nǐ dìdi gèzi zhēn gāo, yǒu yì mǐ bā wǔ ba?
+? Bà nội bạn bao nhiêu tuổi rồi? — Bà 65 tuổi, cầm tinh con rắn. | 你奶奶多大年纪了？——她六十五岁，属蛇。 | Nǐ nǎinai duō dà niánjì le? — Tā liùshíwǔ suì, shǔ shé.
+? Tôi không có xe đạp, tôi đi mượn một chiếc. | 我没有自行车，我去借一辆。 | Wǒ méiyǒu zìxíngchē, wǒ qù jiè yí liàng.
+% 你今年多大？你属什么？ | Nǐ jīnnián duō dà? Nǐ shǔ shénme? | Năm nay bạn bao nhiêu tuổi? Bạn cầm tinh con gì?
+% 你多高？多重？ | Nǐ duō gāo? Duō zhòng? | Bạn cao bao nhiêu? Nặng bao nhiêu?
+% 你喜欢吃什么菜？喝什么？ | Nǐ xǐhuan chī shénme cài? Hē shénme? | Bạn thích ăn món gì? Uống gì?
+% 你每天怎么去公司或者学校？ | Nǐ měitiān zěnme qù gōngsī huòzhě xuéxiào? | Mỗi ngày bạn đến công ty hoặc trường bằng gì?
+% 周末你想去哪儿玩儿？ | Zhōumò nǐ xiǎng qù nǎr wánr? | Cuối tuần bạn muốn đi chơi đâu?
+
 === 4 | Hẹn gặp, lịch học, thể thao, kỹ năng
 
 ## b25 | Buổi 25 | 我们一起去看电影吧
@@ -1249,6 +1353,35 @@ Cụm giới từ đứng trước động từ. 在 ở, tại; 给 cho; 跟/�
 我在看书呢。 | Wǒ zài kàn shū ne. | Tôi đang đọc sách.
 他们在操场踢足球。 | Tāmen zài cāochǎng tī zúqiú. | Họ đang đá bóng ở sân vận động.
 
+## lt4 | Luyện tập chặng 4 | Hẹn hò, lịch học, thể thao
+@ 早饭 | zǎofàn | Danh từ | Bữa sáng
+@ 午饭 | wǔfàn | Danh từ | Bữa trưa
+@ 晚饭 | wǎnfàn | Danh từ | Bữa tối
+@ 常常 | chángcháng | Phó từ | Thường hay
+@ 聊 | liáo | Động từ | Nói chuyện, tán gẫu
+@ 些 | xiē | Lượng từ | Vài, mấy (cái)
+@ 这些 | zhèxiē | Đại từ | Những cái này
+@ 那些 | nàxiē | Đại từ | Những cái kia
+@ 字 | zì | Danh từ | Chữ
+@ 象棋 | xiàngqí | Danh từ | Cờ tướng
+@ 羽毛球 | yǔmáoqiú | Danh từ | Cầu lông
+@ 健康 | jiànkāng | Tính từ | Khỏe mạnh
+> Đọc | 我很喜欢运动。我最喜欢的运动是跑步和游泳。 | Wǒ hěn xǐhuan yùndòng. Wǒ zuì xǐhuan de yùndòng shì pǎobù hé yóuyǒng. | Tôi rất thích thể thao. Môn tôi thích nhất là chạy bộ và bơi.
+> Đọc | 我常常跟朋友去公园跑步，有时候也去体育馆游泳。 | Wǒ chángcháng gēn péngyou qù gōngyuán pǎobù, yǒu shíhou yě qù tǐyùguǎn yóuyǒng. | Tôi hay cùng bạn đi công viên chạy bộ, có lúc cũng đến nhà thi đấu bơi.
+> Đọc | 我们班的同学也很喜欢运动。有的喜欢打羽毛球，有的喜欢下象棋。 | Wǒmen bān de tóngxué yě hěn xǐhuan yùndòng. Yǒude xǐhuan dǎ yǔmáoqiú, yǒude xǐhuan xià xiàngqí. | Các bạn lớp tôi cũng rất thích thể thao. Có bạn thích chơi cầu lông, có bạn thích chơi cờ tướng.
+> Đọc | 我们常常运动，因为运动让我们越来越健康。 | Wǒmen chángcháng yùndòng, yīnwèi yùndòng ràng wǒmen yuè lái yuè jiànkāng. | Chúng tôi thường vận động, vì vận động làm chúng tôi ngày càng khỏe hơn.
+? Tôi muốn mời bạn tối mai đi ăn tối, sau đó cùng đi xem phim. | 我想请你明天晚上去吃晚饭，然后一起去看电影。 | Wǒ xiǎng qǐng nǐ míngtiān wǎnshang qù chī wǎnfàn, ránhòu yìqǐ qù kàn diànyǐng.
+? Tôi học tiếng Trung được 3 tháng rồi, tôi biết nói một chút tiếng Trung. | 我学了三个月汉语，我会说一点儿汉语。 | Wǒ xué le sān ge yuè Hànyǔ, wǒ huì shuō yìdiǎnr Hànyǔ.
+? Thứ 2, 4, 6 tôi học tiếng Trung từ 8 giờ đến 10 giờ tối. | 星期一、三、五晚上八点到十点我学习汉语。 | Xīngqīyī, sān, wǔ wǎnshang bā diǎn dào shí diǎn wǒ xuéxí Hànyǔ.
+? Bây giờ tôi đang đá bóng ở sân vận động. | 我现在在操场踢足球呢。 | Wǒ xiànzài zài cāochǎng tī zúqiú ne.
+? Anh ấy là người hài hước và cởi mở. | 他是一个幽默、开朗的人。 | Tā shì yí ge yōumò, kāilǎng de rén.
+? Người Việt Nam chúng tôi đều thích dùng đũa. | 我们越南人都喜欢用筷子。 | Wǒmen Yuènán rén dōu xǐhuan yòng kuàizi.
+% 你在做什么呢？ | Nǐ zài zuò shénme ne? | Bạn đang làm gì thế?
+% 你周末一般做什么？ | Nǐ zhōumò yìbān zuò shénme? | Cuối tuần bạn thường làm gì?
+% 你会游泳吗？你会踢足球吗？ | Nǐ huì yóuyǒng ma? Nǐ huì tī zúqiú ma? | Bạn biết bơi không? Biết đá bóng không?
+% 你从几点到几点工作？ | Nǐ cóng jǐ diǎn dào jǐ diǎn gōngzuò? | Bạn làm việc từ mấy giờ đến mấy giờ?
+% 你会用手机输入汉字吗？ | Nǐ huì yòng shǒujī shūrù Hànzì ma? | Bạn biết gõ chữ Hán bằng điện thoại không?
+
 === 5 | Hỏi đường, nhà ở, sức khỏe, quần áo
 
 ## b30 | Buổi 30 | 往前一直走
@@ -1602,6 +1735,31 @@ Lặp động từ cho thấy làm trong thời gian ngắn, làm thử, hoặc 
 > B | 我家附近有一家衣服店，离这儿不远。往前走，到路口往左拐就是。 | Wǒ jiā fùjìn yǒu yì jiā yīfu diàn, lí zhèr bù yuǎn. Wǎng qián zǒu, dào lùkǒu wǎng zuǒ guǎi jiù shì. | Gần nhà mình có một cửa hàng quần áo, cách đây không xa. Đi thẳng, đến ngã tư rẽ trái là tới.
 > A | 太好了，周末我们一起去看看吧！ | Tài hǎo le, zhōumò wǒmen yìqǐ qù kànkan ba! | Tuyệt quá, cuối tuần mình cùng đi xem nhé!
 
+## lt5 | Luyện tập chặng 5 | Chỉ đường, ký túc xá, sở thích, ốm đau
+@ 十字路口 | shízì lùkǒu | Danh từ | Ngã tư
+@ 红绿灯 | hónglǜdēng | Danh từ | Đèn giao thông
+@ 流 | liú | Động từ | Chảy
+@ 流鼻涕 | liú bítì | Động từ | Chảy nước mũi
+@ 公共厨房 | gōnggòng chúfáng | Danh từ | Bếp chung
+@ 电视 | diànshì | Danh từ | Tivi
+@ 邮局 | yóujú | Danh từ | Bưu điện
+> Đọc | 我家离学校不远，坐公共汽车二十分钟就到了。 | Wǒ jiā lí xuéxiào bù yuǎn, zuò gōnggòng qìchē èrshí fēnzhōng jiù dào le. | Nhà tôi cách trường không xa, đi xe buýt 20 phút là tới.
+> Đọc | 从我家往前一直走，到第一个十字路口往右拐，再走大概一百米就是邮局。 | Cóng wǒ jiā wǎng qián yìzhí zǒu, dào dì yī ge shízì lùkǒu wǎng yòu guǎi, zài zǒu dàgài yìbǎi mǐ jiù shì yóujú. | Từ nhà tôi đi thẳng, đến ngã tư đầu tiên rẽ phải, đi thêm khoảng 100 mét là bưu điện.
+> Đọc | 我住在学校的宿舍，房间里有电视，还可以上网。 | Wǒ zhù zài xuéxiào de sùshè, fángjiān li yǒu diànshì, hái kěyǐ shàngwǎng. | Tôi ở ký túc xá của trường, trong phòng có tivi, còn lên mạng được.
+> Đọc | 房间里不能做饭，每层楼有一个公共厨房。 | Fángjiān li bù néng zuò fàn, měi céng lóu yǒu yí ge gōnggòng chúfáng. | Trong phòng không được nấu ăn, mỗi tầng có một bếp chung.
+> Đọc | 我的爱好是书法和画画儿，每个星期三下午我去学太极拳。 | Wǒ de àihào shì shūfǎ hé huà huàr, měi ge xīngqīsān xiàwǔ wǒ qù xué tàijíquán. | Sở thích của tôi là thư pháp và vẽ tranh, chiều thứ Tư hàng tuần tôi đi học thái cực quyền.
+? Hôm nay mẹ bảo tôi đi chợ mua rau, sau đó về nhà nấu cơm. | 今天妈妈让我去市场买菜，然后回家做饭。 | Jīntiān māma ràng wǒ qù shìchǎng mǎi cài, ránhòu huí jiā zuò fàn.
+? Em gái tôi gần đây hay bị ốm, sốt cao, chảy nước mũi và đau họng. | 我妹妹最近常常生病，发高烧、流鼻涕、嗓子疼。 | Wǒ mèimei zuìjìn chángcháng shēngbìng, fā gāoshāo, liú bítì, sǎngzi téng.
+? Tôi đau đầu suốt, hơi sốt, người cũng rất mệt. | 我一直头疼，有点儿发烧，身体也很累。 | Wǒ yìzhí tóu téng, yǒudiǎnr fāshāo, shēntǐ yě hěn lèi.
+? Cái váy này hơi rộng, cho tôi cái cỡ nhỏ hơn nhé. | 这条裙子有点儿肥，给我一条小一点儿的吧。 | Zhè tiáo qúnzi yǒudiǎnr féi, gěi wǒ yì tiáo xiǎo yìdiǎnr de ba.
+? Tôi thích mặc đồ màu trắng hoặc đen. | 我喜欢穿白色或者黑色的衣服。 | Wǒ xǐhuan chuān báisè huòzhě hēisè de yīfu.
+? Bạn thấy cái váy này có hợp với tôi không? | 你觉得这条裙子适合我吗？ | Nǐ juéde zhè tiáo qúnzi shìhé wǒ ma?
+% 从你家去公司或者学校怎么走？ | Cóng nǐ jiā qù gōngsī huòzhě xuéxiào zěnme zǒu? | Từ nhà bạn đến công ty hoặc trường đi thế nào?
+% 你家附近有地铁吗？ | Nǐ jiā fùjìn yǒu dìtiě ma? | Gần nhà bạn có tàu điện ngầm không?
+% 你有什么爱好？为什么？ | Nǐ yǒu shénme àihào? Wèishénme? | Bạn có sở thích gì? Vì sao?
+% 你最近身体怎么样？有没有生病？ | Nǐ zuìjìn shēntǐ zěnmeyàng? Yǒu méiyǒu shēngbìng? | Dạo này bạn khỏe không? Có bị ốm không?
+% 你喜欢穿什么颜色的衣服？ | Nǐ xǐhuan chuān shénme yánsè de yīfu? | Bạn thích mặc quần áo màu gì?
+
 === 6 | Trình độ, so sánh, thời tiết, du lịch
 
 ## b39 | Buổi 39–40 | 我打算去中国旅行
@@ -1788,6 +1946,45 @@ Không dùng 很, 太, 非常, 最 trước tính từ trong câu 比; muốn nh
 > A | 放假你打算去哪儿旅行？ | Fàngjià nǐ dǎsuan qù nǎr lǚxíng? | Nghỉ lễ bạn định đi du lịch đâu?
 > B | 我打算跟朋友去中国看名胜古迹，尝尝中国菜。 | Wǒ dǎsuan gēn péngyou qù Zhōngguó kàn míngshèng gǔjì, chángchang Zhōngguó cài. | Mình định cùng bạn đi Trung Quốc ngắm danh lam thắng cảnh, nếm thử món Trung.
 > A | 南方菜比较清淡，北方菜油一点儿。 | Nánfāng cài bǐjiào qīngdàn, běifāng cài yóu yìdiǎnr. | Món miền Nam khá thanh đạm, món miền Bắc nhiều dầu mỡ hơn chút.
+
+## lt6 | Luyện tập chặng 6 | Thời tiết, món ăn, du lịch
+@ 春天 | chūntiān | Danh từ | Mùa xuân
+@ 夏天 | xiàtiān | Danh từ | Mùa hè
+@ 秋天 | qiūtiān | Danh từ | Mùa thu
+@ 冬天 | dōngtiān | Danh từ | Mùa đông
+@ 雪 | xuě | Danh từ | Tuyết
+@ 雨 | yǔ | Danh từ | Mưa
+@ 白天 | báitiān | Danh từ | Ban ngày
+@ 夜间 | yèjiān | Danh từ | Ban đêm
+@ 多云 | duōyún | Tính từ | Nhiều mây
+@ 风向 | fēngxiàng | Danh từ | Hướng gió
+@ 风力 | fēnglì | Danh từ | Sức gió
+@ 转 | zhuǎn | Động từ | Chuyển, đổi
+@ 变化 | biànhuà | Động từ, danh từ | Thay đổi
+@ 差 | chà | Tính từ | Chênh lệch
+@ 沙尘 | shāchén | Danh từ | Cát bụi
+@ 甜 | tián | Tính từ | Ngọt
+@ 咸 | xián | Tính từ | Mặn
+@ 酸 | suān | Tính từ | Chua
+@ 辣 | là | Tính từ | Cay
+@ 有名 | yǒumíng | Tính từ | Nổi tiếng
+@ 比较 | bǐjiào | Phó từ | Khá, tương đối
+> Đọc | 河内有四个季节。春天很暖和，常常下小雨。 | Hénèi yǒu sì ge jìjié. Chūntiān hěn nuǎnhuo, chángcháng xià xiǎo yǔ. | Hà Nội có bốn mùa. Mùa xuân ấm áp, hay mưa phùn.
+> Đọc | 夏天很热，气温比较高，有时候能到三十八度。 | Xiàtiān hěn rè, qìwēn bǐjiào gāo, yǒu shíhou néng dào sānshíbā dù. | Mùa hè rất nóng, nhiệt độ khá cao, có lúc lên tới 38 độ.
+> Đọc | 秋天最舒服，天气凉快，很多人喜欢出去玩儿。 | Qiūtiān zuì shūfu, tiānqì liángkuai, hěn duō rén xǐhuan chūqu wánr. | Mùa thu dễ chịu nhất, trời mát mẻ, nhiều người thích ra ngoài chơi.
+> Đọc | 冬天比较冷，可是不下雪。白天和夜间的气温差不太大。 | Dōngtiān bǐjiào lěng, kěshì bú xià xuě. Báitiān hé yèjiān de qìwēn chà bú tài dà. | Mùa đông khá lạnh nhưng không có tuyết. Nhiệt độ ngày và đêm chênh không nhiều.
+> Đọc | 越南菜不太油，有的甜，有的酸，有的辣，都很好吃。 | Yuènán cài bú tài yóu, yǒude tián, yǒude suān, yǒude là, dōu hěn hǎochī. | Món Việt không nhiều dầu mỡ lắm, có món ngọt, có món chua, có món cay, đều rất ngon.
+? Hôm nay lạnh hơn hôm qua. | 今天比昨天冷。 | Jīntiān bǐ zuótiān lěng.
+? Táo không đắt bằng chuối. | 苹果没有香蕉那么贵。 | Píngguǒ méiyǒu xiāngjiāo nàme guì.
+? Bạn nói tiếng Trung rất lưu loát, phát âm cũng rất chuẩn. | 你汉语说得很流利，发音也很准。 | Nǐ Hànyǔ shuō de hěn liúlì, fāyīn yě hěn zhǔn.
+? Tôi muốn mua một chiếc áo giống của bạn. | 我想买一件跟你一样的衣服。 | Wǒ xiǎng mǎi yí jiàn gēn nǐ yíyàng de yīfu.
+? Kỳ nghỉ tôi định đi du lịch Thượng Hải. | 假期我打算去上海旅行。 | Jiàqī wǒ dǎsuan qù Shànghǎi lǚxíng.
+? Hôm qua tôi mua một quyển từ điển. | 昨天我买了一本词典。 | Zuótiān wǒ mǎi le yì běn cídiǎn.
+% 你的汉语怎么样？你说得流利吗？ | Nǐ de Hànyǔ zěnmeyàng? Nǐ shuō de liúlì ma? | Tiếng Trung của bạn thế nào? Bạn nói có lưu loát không?
+% 你家乡的天气怎么样？ | Nǐ jiāxiāng de tiānqì zěnmeyàng? | Thời tiết quê bạn thế nào?
+% 你最喜欢哪个季节？为什么？ | Nǐ zuì xǐhuan nǎge jìjié? Wèishénme? | Bạn thích mùa nào nhất? Vì sao?
+% 韩国菜、日本菜、西餐和中餐，你最喜欢哪种？ | Hánguó cài, Rìběn cài, xīcān hé zhōngcān, nǐ zuì xǐhuan nǎ zhǒng? | Món Hàn, món Nhật, món Tây và món Trung, bạn thích loại nào nhất?
+% 假期你有什么打算？ | Jiàqī nǐ yǒu shénme dǎsuan? | Kỳ nghỉ bạn có dự định gì?
 
 === 7 | Mua sắm, thuê nhà, nhà hàng, thói quen
 
@@ -2065,3 +2262,28 @@ Thời lượng đứng sau động từ. Tân ngữ chỉ người đặt trư�
 > A | 菜马上就来。 | Cài mǎshàng jiù lái. | Món ăn ra ngay ạ.
 > B | 服务员，买单！剩下的菜给我打包，谢谢。 | Fúwùyuán, mǎidān! Shèngxià de cài gěi wǒ dǎbāo, xièxie. | Phục vụ ơi, thanh toán! Món còn thừa gói giúp tôi, cảm ơn.
 > A | 一共一百二十块。欢迎下次再来！ | Yígòng yìbǎi èrshí kuài. Huānyíng xià cì zài lái! | Tổng cộng 120 tệ. Hẹn gặp lại lần sau!
+
+## lt7 | Luyện tập chặng 7 | Mua sắm, thuê nhà, gọi món
+@ 折 | zhé | Danh từ | Phần (giảm giá): 八折 = giảm 20%
+@ 辣子鸡丁 | làzǐ jīdīng | Danh từ | Gà xào cay
+@ 鱼香肉丝 | yúxiāng ròusī | Danh từ | Thịt xào ngư hương
+@ 红烧肉 | hóngshāoròu | Danh từ | Thịt kho
+@ 糖醋排骨 | tángcù páigǔ | Danh từ | Sườn xào chua ngọt
+@ 那里 | nàlǐ | Đại từ | Chỗ đó
+@ 超市 | chāoshì | Danh từ | Siêu thị
+> Đọc | 很多人喜欢每个星期去一次超市，一次多买一些东西。 | Hěn duō rén xǐhuan měi ge xīngqī qù yí cì chāoshì, yí cì duō mǎi yìxiē dōngxi. | Nhiều người thích mỗi tuần đi siêu thị một lần, mỗi lần mua nhiều đồ một chút.
+> Đọc | 周末超市的人很多，交钱的时候要排很长的队。 | Zhōumò chāoshì de rén hěn duō, jiāo qián de shíhou yào pái hěn cháng de duì. | Cuối tuần siêu thị rất đông, lúc trả tiền phải xếp hàng dài.
+> Đọc | 我住在一套小公寓里，有一个卧室和一个客厅。 | Wǒ zhù zài yí tào xiǎo gōngyù li, yǒu yí ge wòshì hé yí ge kètīng. | Tôi sống trong một căn hộ nhỏ, có một phòng ngủ và một phòng khách.
+> Đọc | 房租虽然有点儿贵，但是周围的环境很好，又干净又安静。 | Fángzū suīrán yǒudiǎnr guì, dànshì zhōuwéi de huánjìng hěn hǎo, yòu gānjìng yòu ānjìng. | Tiền thuê tuy hơi đắt nhưng môi trường xung quanh rất tốt, vừa sạch vừa yên tĩnh.
+> Đọc | 我对我的房子很满意。欢迎你们来我家玩儿！ | Wǒ duì wǒ de fángzi hěn mǎnyì. Huānyíng nǐmen lái wǒ jiā wánr! | Tôi rất hài lòng với nhà mình. Mời các bạn đến nhà tôi chơi!
+? Chiếc áo len này đang giảm giá, chỉ 200 tệ. | 这件毛衣打折，只要两百块。 | Zhè jiàn máoyī dǎzhé, zhǐ yào liǎngbǎi kuài.
+? Hôm qua tôi thử chiếc áo này, thấy hơi rộng. | 昨天我试了试这件衣服，觉得有点儿肥。 | Zuótiān wǒ shì le shì zhè jiàn yīfu, juéde yǒudiǎnr féi.
+? Nhà mới của tôi tuy không to nhưng rất thoải mái. | 我的新家虽然不大，但是很舒服。 | Wǒ de xīn jiā suīrán bú dà, dànshì hěn shūfu.
+? Hôm qua bạn đến muộn, sao hôm nay lại muộn nữa? | 你昨天迟到了，怎么今天又迟到了？ | Nǐ zuótiān chídào le, zěnme jīntiān yòu chídào le?
+? Phục vụ ơi, cho thêm một bát cơm, đồ thừa gói lại giúp tôi. | 服务员，加一碗饭，剩下的给我打包。 | Fúwùyuán, jiā yì wǎn fàn, shèngxià de gěi wǒ dǎbāo.
+? Tôi đã học tiếng Trung một tiếng rưỡi rồi. | 我已经学了一个半小时汉语了。 | Wǒ yǐjīng xué le yí ge bàn xiǎoshí Hànyǔ le.
+% 你住在哪儿？房子有多大？ | Nǐ zhù zài nǎr? Fángzi yǒu duō dà? | Bạn sống ở đâu? Nhà rộng bao nhiêu?
+% 交通方便吗？周围环境怎么样？ | Jiāotōng fāngbiàn ma? Zhōuwéi huánjìng zěnmeyàng? | Giao thông có tiện không? Môi trường xung quanh thế nào?
+% 你对你的房子满意吗？ | Nǐ duì nǐ de fángzi mǎnyì ma? | Bạn có hài lòng với nhà của mình không?
+% 你一般什么时候去超市？买什么？ | Nǐ yìbān shénme shíhou qù chāoshì? Mǎi shénme? | Bạn thường đi siêu thị lúc nào? Mua gì?
+% 去饭店的时候，你常点什么菜？ | Qù fàndiàn de shíhou, nǐ cháng diǎn shénme cài? | Khi đi nhà hàng bạn hay gọi món gì?
