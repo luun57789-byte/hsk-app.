@@ -6,10 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "npx serve out",
-    "build-data": "node scripts/build-data.mjs",
+    "build-data": "node scripts/build-data.mjs && node scripts/build-course.mjs",
+    "build-course": "node scripts/build-course.mjs",
     "test": "node --test --test-concurrency=1 scripts/hw.test.mjs scripts/pron.test.mjs scripts/hanviet.test.mjs scripts/annotate.test.mjs",
     "predev": "node scripts/copy-ocr.mjs",
-    "prebuild": "node scripts/copy-ocr.mjs"
+    "prebuild": "node scripts/copy-ocr.mjs && node scripts/build-course.mjs"
   },
   "dependencies": {
     "hanzi-writer": "^3.7.2",

@@ -9,6 +9,7 @@ Web học tiếng Trung theo HSK 3.0 và HSK 2.0, chạy trên máy tính và đ
 - Trang chi tiết từ: pinyin, nghĩa, cấp HSK, nghe phát âm, câu ví dụ, thứ tự nét có hoạt hình và tập viết.
 - Chấm điểm phát âm bằng micro (cần Chrome, Edge hoặc Safari và có mạng).
 - Luyện tập: luyện nghe chọn đáp án và luyện phát âm theo cấp HSK hoặc theo flashcard của bạn.
+- Mục "Khóa học": 28 bài theo tài liệu các buổi học trên lớp (Buổi 8 đến Buổi 46 và 7 lần ôn tập), gồm 951 từ vựng có xem thứ tự nét và luyện viết lại từng chữ, 201 điểm ngữ pháp, hội thoại và câu ví dụ để đọc, nghe (đọc lần lượt, chỉnh tốc độ, chế độ luyện nghe ẩn chữ), luyện nói có chấm điểm, bài kiểm tra nhanh, thêm cả bài vào bộ thẻ và đánh dấu bài đã học.
 - Mục "Học": 24 điểm ngữ pháp sơ cấp, 40 câu khẩu ngữ, 59 câu giao tiếp hàng ngày theo chủ đề, đều tự soạn, có pinyin, nghĩa Việt và nút nghe.
 - Học qua bài hát: dán lời bài hát của bạn (kể cả dạng .lrc có mốc thời gian), web tự thêm pinyin, tra nghĩa từng từ và chạy chữ karaoke. Lời chỉ lưu trên máy bạn.
 - Lộ trình HSK 3.0 (cấp 1 đến 7-9) và HSK 2.0 (cấp 1 đến 6) với tiến độ học.
@@ -29,7 +30,7 @@ npm run build      # tạo bản web tĩnh trong thư mục out/
 
 ## Dữ liệu
 
-`npm run build-data` tạo lại các tệp trong `public/data` và `public/hanzi` từ nguồn mở. Nghĩa ngắn viết tay nằm trong `data/vi-*.tsv` (cột: từ, nghĩa, pinyin sửa lại nếu cần), câu ví dụ nằm trong `data/examples.tsv` (cột: câu, pinyin, nghĩa tiếng Việt), ngữ pháp trong `data/grammar.txt`, khẩu ngữ và câu giao tiếp trong `data/phrases.tsv`. Sửa hoặc thêm rồi chạy lại lệnh trên.
+`npm run build-data` tạo lại các tệp trong `public/data` và `public/hanzi` từ nguồn mở. Nghĩa ngắn viết tay nằm trong `data/vi-*.tsv` (cột: từ, nghĩa, pinyin sửa lại nếu cần), câu ví dụ nằm trong `data/examples.tsv` (cột: câu, pinyin, nghĩa tiếng Việt), ngữ pháp trong `data/grammar.txt`, khẩu ngữ và câu giao tiếp trong `data/phrases.tsv`, nội dung Khóa học trong `data/course.txt` (cách viết ghi ở đầu `scripts/build-course.mjs`; `npm run build-course` chỉ tạo lại phần này). Sửa hoặc thêm rồi chạy lại lệnh trên.
 
 ## Nguồn và giấy phép dữ liệu
 
