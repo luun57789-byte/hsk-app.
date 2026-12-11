@@ -1,7 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { speak } from "@/lib/dict";
-import { currentVoice, loadVoiceSettings, mandarinVoices, onVoicesChanged, saveVoiceSettings } from "@/lib/voice";
+import { currentVoice, loadVoiceSettings, mandarinVoices, onVoicesChanged, saveVoiceSettings, speak } from "@/lib/dict";
 import Icon from "./Icon";
 
 const SAMPLE = "你好！我们一起学习汉语吧。";
