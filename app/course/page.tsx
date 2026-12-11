@@ -9,6 +9,7 @@ import Icon from "@/components/Icon";
 import StrokeOrder from "@/components/StrokeOrder";
 import WriteQuiz from "@/components/WriteQuiz";
 import Pronounce from "@/components/Pronounce";
+import VoicePicker from "@/components/VoicePicker";
 
 type Word = [w: string, p: string, pos: string, vi: string];
 type Line = [zh: string, p: string, vi: string];
@@ -26,6 +27,16 @@ const loadCourse = () => (cache ??= fetch(`${BASE}/data/course.json`).then((r) =
 const isHan = (c: string) => /\p{Script=Han}/u.test(c);
 const shuffle = <T,>(a: T[]) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 const tagClass = (pos: string) => (/^động/i.test(pos) ? "tag-v" : /^danh/i.test(pos) ? "tag-n" : "tag-o");
+
+/** Big listen button plus a slow one, for words and sentences. */
+function Say({ text }: { text: string }) {
+  return (
+    <span className="say">
+      <button className="say-btn" onClick={() => speak(text)} aria-label={`Nghe: ${text}`} title="Nghe phát âm"><Icon name="sound" size={20} /></button>
+      <button className="say-slow" onClick={() => speak(text, 0.6)} aria-label={`Nghe chậm: ${text}`} title="Nghe chậm">Chậm</button>
+    </span>
+  );
+}
 
 function Course() {
   const id = useSearchParams().get("l");
@@ -50,6 +61,7 @@ function Course() {
         Soạn theo tài liệu các buổi học trên lớp của bạn: {all.length} bài, {words} từ. Mỗi bài có từ vựng (xem và tập viết nét), ngữ pháp, câu ví dụ để đọc, nghe, luyện nói và bài kiểm tra nhanh.
       </p>
       <div className="bar" style={{ margin: "12px 0 4px" }}><i style={{ width: `${(done.length / all.length) * 100}%` }} /></div>
+      <div style={{ margin: "8px 0" }}><VoicePicker /></div>
       <p className="muted" style={{ fontSize: "0.8rem" }}>Đã học {done.filter((d) => all.some((l) => l.id === d)).length}/{all.length} bài</p>
       {chapters.map((c) => (
         <div key={c.n}>
@@ -88,6 +100,7 @@ function LessonView({ lesson: l, chapter, prev, next, done, onToggleDone }: { le
       <Link href="/course/" className="row muted" style={{ gap: 4, marginBottom: 6 }}><Icon name="back" size={16} /> Khóa học · Chặng {chapter.n}</Link>
       <h1 style={{ marginBottom: 2 }}>{l.name}</h1>
       <p className="han" style={{ fontSize: "1.2rem", margin: "0 0 14px" }}>{l.title}</p>
+      <div style={{ marginBottom: 10 }}><VoicePicker /></div>
       <div className="levels" style={{ marginBottom: 16 }}>
         {tabs.map(([t, label]) => <button key={t} className={tab === t ? "on" : ""} onClick={() => setTab(t)}>{label}</button>)}
       </div>
@@ -157,7 +170,7 @@ function VocabTab({ lesson: l }: { lesson: Lesson }) {
                   </span>
                 </button>
                 <span className="word-actions">
-                  <button className="icon-btn" onClick={() => speak(v[0])} aria-label={`Nghe ${v[0]}`}><Icon name="sound" size={18} /></button>
+                  <Say text={v[0]} />
                   {chars.length > 0 && <button className="icon-btn" onClick={() => setOpen(open === key ? null : key)} aria-label="Viết"><Icon name="edit" size={18} /></button>}
                 </span>
               </div>
@@ -202,7 +215,7 @@ function WriteTab({ words }: { words: Word[] }) {
         <div style={{ fontSize: "1.15rem", fontWeight: 700, margin: "6px 0 2px" }}>{v[3]}</div>
         <div className="row" style={{ justifyContent: "center", gap: 4 }}>
           <Pinyin text={v[1]} className="pin-lg" />
-          <button className="icon-btn" onClick={() => speak(v[0])} aria-label="Nghe"><Icon name="sound" size={18} /></button>
+          <Say text={v[0]} />
         </div>
         <div style={{ marginTop: 10 }}>
           <WriteQuiz key={`${i}-${v[0]}`} word={v[0]} outline={outline} onDone={(m) => { setScore((s) => ({ ...s, [i]: m })); setShowWord(true); }} />
@@ -237,7 +250,7 @@ function Sentence({ x, who, active, showPy, showVi, hideZh }: { x: Line; who?: s
         {speakOpen && <div style={{ marginTop: 6 }}><Pronounce word={x[0]} /></div>}
       </div>
       <span className="word-actions">
-        <button className="icon-btn" onClick={() => speak(x[0])} aria-label={`Nghe: ${x[0]}`}><Icon name="sound" size={18} /></button>
+        <Say text={x[0]} />
         <button className="icon-btn" onClick={() => setSpeakOpen(!speakOpen)} aria-label="Luyện nói" title="Luyện nói"><Icon name="practice" size={18} /></button>
       </span>
     </div>
@@ -266,7 +279,7 @@ function ReadTab({ lesson: l }: { lesson: Lesson }) {
   const [showPy, setShowPy] = useState(true);
   const [showVi, setShowVi] = useState(true);
   const [listen, setListen] = useState(false);
-  const [rate, setRate] = useState(0.8);
+  const [rate, setRate] = useState(1);
   const [now, setNow] = useState(-1);
   const stop = useRef(false);
   const playing = now >= 0;
@@ -292,7 +305,7 @@ function ReadTab({ lesson: l }: { lesson: Lesson }) {
         <div className="row">
           <button className="primary" onClick={() => play()}>{playing ? "■ Dừng" : "▶ Đọc tất cả"}</button>
           <select value={rate} onChange={(e) => setRate(+e.target.value)} aria-label="Tốc độ">
-            <option value={0.6}>Chậm</option><option value={0.8}>Vừa</option><option value={1}>Bình thường</option>
+            <option value={0.65}>Chậm</option><option value={0.8}>Hơi chậm</option><option value={1}>Bình thường</option>
           </select>
         </div>
         <div className="row" style={{ marginTop: 10, fontSize: "0.9rem" }}>
@@ -303,7 +316,7 @@ function ReadTab({ lesson: l }: { lesson: Lesson }) {
       </div>
       {dialog.length > 0 && <><h2>Hội thoại</h2><div className="list card">{dialog.map((_, k) => row(k))}</div></>}
       {examples.length > 0 && <><h2>Câu ví dụ trong bài</h2><div className="list card">{examples.map((_, k) => row(dialog.length + k))}</div></>}
-      <p className="muted" style={{ fontSize: "0.8rem" }}>Bấm biểu tượng tai nghe bên phải để tự đọc câu và được chấm điểm phát âm.</p>
+      <p className="muted" style={{ fontSize: "0.8rem" }}>Bấm loa để nghe, "Chậm" để nghe chậm, biểu tượng tai nghe để tự đọc câu và được chấm điểm phát âm.</p>
     </>
   );
 }

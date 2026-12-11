@@ -4,6 +4,7 @@ import Link from "next/link";
 import { BASE, speak } from "@/lib/dict";
 import Pinyin from "@/components/Pinyin";
 import Icon from "@/components/Icon";
+import VoicePicker from "@/components/VoicePicker";
 
 type Line = [zh: string, pinyin: string, vi: string, note?: string];
 type Data = {
@@ -46,6 +47,7 @@ export default function Learn() {
         ))}
         <Link href="/songs/" className="chip-link">🎵 Học qua bài hát</Link>
       </div>
+      <div style={{ marginBottom: 12 }}><VoicePicker /></div>
       {!data && <p className="muted">Đang tải…</p>}
       {data && tab === "grammar" && (
         <>

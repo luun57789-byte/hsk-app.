@@ -1,3 +1,4 @@
+import { currentVoice, loadVoiceSettings } from "./voice";
 export type Entry = {
   s: string; // simplified
   t: string; // traditional
@@ -148,22 +149,27 @@ export const levelLabel = (e: Entry) =>
     e.h2 ? `HSK 2.0: ${e.h2}` : "",
   ].filter(Boolean);
 
-export function speak(text: string) {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+function utterance(text: string, slow: number) {
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = "zh-CN";
-  u.rate = 0.8;
+  const v = currentVoice();
+  if (v) u.voice = v;
+  u.lang = v?.lang || "zh-CN";
+  u.rate = loadVoiceSettings().rate * slow;
+  return u;
+}
+
+/** Read Chinese aloud with the best (or the learner's chosen) Mandarin voice. slow < 1 reads slower. */
+export function speak(text: string, slow = 1) {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
   window.speechSynthesis.cancel();
-  window.speechSynthesis.speak(u);
+  window.speechSynthesis.speak(utterance(text, slow));
 }
 
 /** Speak and wait until done (for reading several sentences in a row). Resolves early if speech is unavailable. */
-export function speakAsync(text: string, rate = 0.8): Promise<void> {
+export function speakAsync(text: string, slow = 1): Promise<void> {
   return new Promise((done) => {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) return done();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = "zh-CN";
-    u.rate = rate;
+    const u = utterance(text, slow);
     u.onend = () => done();
     u.onerror = () => done();
     window.speechSynthesis.speak(u);

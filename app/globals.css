@@ -155,3 +155,6 @@ textarea:focus { border-color: var(--accent); }
 .write-box { background: var(--card-solid); border: 1.5px dashed var(--muted); border-radius: 16px;
   background-image: linear-gradient(var(--line), var(--line)), linear-gradient(var(--line), var(--line));
   background-size: 100% 1px, 1px 100%; background-position: center; background-repeat: no-repeat; }
+.say { display: inline-flex; align-items: center; gap: 4px; }
+.say-btn { padding: 7px; border-radius: 999px; background: var(--accent-soft); border-color: transparent; display: inline-flex; color: var(--accent); }
+.say-slow { padding: 4px 8px; border-radius: 999px; font-size: 0.72rem; border-color: var(--line); color: var(--muted); }
