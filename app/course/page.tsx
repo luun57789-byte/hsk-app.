@@ -11,10 +11,10 @@ import WriteQuiz from "@/components/WriteQuiz";
 import Pronounce from "@/components/Pronounce";
 import VoicePicker from "@/components/VoicePicker";
 
-type Word = [w: string, p: string, pos: string, vi: string];
+type Word = [w: string, p: string, pos: string, vi: string, hv?: string];
 type Line = [zh: string, p: string, vi: string];
 type Point = { title: string; pattern: string; note: string; examples: Line[] };
-type Lesson = { id: string; name: string; title: string; vocab: Word[]; grammar: Point[]; dialog: [who: string, zh: string, p: string, vi: string][] };
+type Lesson = { id: string; name: string; title: string; vocab: Word[]; grammar: Point[]; dialog: [who: string, zh: string, p: string, vi: string][]; translate: [vi: string, zh: string, p: string][]; ask: Line[] };
 type Chapter = { n: number; title: string; lessons: Lesson[] };
 
 const DONE = "hsk-course-done-v1";
@@ -74,7 +74,7 @@ function Course() {
                   <strong>{l.name}</strong>
                   <span className="han" style={{ fontSize: "1.05rem" }}>{l.title}</span>
                   <span className="mean" style={{ fontSize: "0.8rem" }}>
-                    {[l.vocab.length && `${l.vocab.length} từ`, l.grammar.length && `${l.grammar.length} điểm ngữ pháp`, l.dialog.length && "hội thoại"].filter(Boolean).join(" · ")}
+                    {[l.vocab.length && `${l.vocab.length} từ`, l.grammar.length && `${l.grammar.length} điểm ngữ pháp`, l.dialog.length && (l.dialog.every((d) => d[0] === "Đọc") ? "bài đọc" : "hội thoại"), l.translate.length && `${l.translate.length} câu dịch`].filter(Boolean).join(" · ")}
                   </span>
                 </span>
                 <span className="muted">›</span>
@@ -87,12 +87,13 @@ function Course() {
   );
 }
 
-const TABS = [["vocab", "Từ vựng"], ["write", "Luyện viết"], ["grammar", "Ngữ pháp"], ["read", "Đọc & nghe"], ["test", "Kiểm tra"]] as const;
+const TABS = [["vocab", "Từ vựng"], ["write", "Luyện viết"], ["grammar", "Ngữ pháp"], ["read", "Đọc & nghe"], ["practice", "Dịch & nói"], ["test", "Kiểm tra"]] as const;
 type Tab = (typeof TABS)[number][0];
 type Nav = (Lesson & { chapter: Chapter }) | undefined;
 
 function LessonView({ lesson: l, chapter, prev, next, done, onToggleDone }: { lesson: Lesson; chapter: Chapter; prev: Nav; next: Nav; done: boolean; onToggleDone: () => void }) {
-  const tabs = TABS.filter(([t]) => (t === "grammar" ? l.grammar.length : t === "read" ? l.grammar.length || l.dialog.length : l.vocab.length));
+  const tabs = TABS.filter(([t]) =>
+    t === "grammar" ? l.grammar.length : t === "read" ? l.grammar.length || l.dialog.length : t === "practice" ? l.translate.length || l.ask.length : l.vocab.length);
   const [tab, setTab] = useState<Tab>(tabs[0][0]);
   useEffect(() => { window.scrollTo(0, 0); return () => window.speechSynthesis?.cancel(); }, []);
   return (
@@ -108,6 +109,7 @@ function LessonView({ lesson: l, chapter, prev, next, done, onToggleDone }: { le
       {tab === "write" && <WriteTab words={l.vocab} />}
       {tab === "grammar" && <GrammarTab points={l.grammar} />}
       {tab === "read" && <ReadTab lesson={l} />}
+      {tab === "practice" && <PracticeTab lesson={l} />}
       {tab === "test" && <TestTab words={l.vocab} />}
       <div className="spread" style={{ marginTop: 28 }}>
         <button className={done ? "" : "primary"} onClick={onToggleDone}>{done ? "✓ Đã học xong" : "Đánh dấu đã học"}</button>
@@ -166,6 +168,7 @@ function VocabTab({ lesson: l }: { lesson: Lesson }) {
                     <Pinyin text={v[1]} />
                     <span className="mean" style={{ visibility: hide ? "hidden" : "visible" }}>
                       {v[3]}{v[2] && <span className={`tag ${tagClass(v[2])}`}>{v[2].toLowerCase()}</span>}
+                      {v[4] && <span className="lvl hv">· {v[4]}</span>}
                     </span>
                   </span>
                 </button>
@@ -236,7 +239,7 @@ function Sentence({ x, who, active, showPy, showVi, hideZh }: { x: Line; who?: s
   const hidden = hideZh && !reveal;
   return (
     <div className={`word-row sentence${active ? " now" : ""}`} style={{ alignItems: "flex-start" }}>
-      {who && <span className="badge" style={{ marginTop: 6 }}>{who}</span>}
+      {who && who !== "Đọc" && <span className="badge" style={{ marginTop: 6 }}>{who}</span>}
       <div className="word-text" style={{ flex: 1 }}>
         {hidden ? (
           <button className="plain muted" onClick={() => setReveal(true)} style={{ padding: "4px 0" }}>Nghe rồi bấm để xem câu</button>
@@ -314,9 +317,51 @@ function ReadTab({ lesson: l }: { lesson: Lesson }) {
           ))}
         </div>
       </div>
-      {dialog.length > 0 && <><h2>Hội thoại</h2><div className="list card">{dialog.map((_, k) => row(k))}</div></>}
+      {dialog.length > 0 && <><h2>{dialog.every((d) => d[0] === "Đọc") ? "Bài đọc" : "Hội thoại"}</h2><div className="list card">{dialog.map((_, k) => row(k))}</div></>}
       {examples.length > 0 && <><h2>Câu ví dụ trong bài</h2><div className="list card">{examples.map((_, k) => row(dialog.length + k))}</div></>}
       <p className="muted" style={{ fontSize: "0.8rem" }}>Bấm loa để nghe, "Chậm" để nghe chậm, biểu tượng tai nghe để tự đọc câu và được chấm điểm phát âm.</p>
+    </>
+  );
+}
+
+function Translate({ t, n }: { t: [string, string, string]; n: number }) {
+  const [show, setShow] = useState(false);
+  return (
+    <div className="word-row" style={{ alignItems: "flex-start" }}>
+      <span className="badge" style={{ marginTop: 2 }}>{n}</span>
+      <div className="word-text" style={{ flex: 1 }}>
+        <span>{t[0]}</span>
+        {show ? (
+          <>
+            <span className="han" style={{ fontSize: "1.25rem", marginTop: 4 }}>{t[1]}</span>
+            <Pinyin text={t[2]} />
+          </>
+        ) : (
+          <button className="plain" style={{ color: "var(--accent)", marginTop: 4, fontWeight: 600 }} onClick={() => setShow(true)}>Tự dịch rồi bấm để xem đáp án</button>
+        )}
+      </div>
+      {show && <Say text={t[1]} />}
+    </div>
+  );
+}
+
+function PracticeTab({ lesson: l }: { lesson: Lesson }) {
+  return (
+    <>
+      {l.translate.length > 0 && (
+        <>
+          <h2 style={{ marginTop: 0 }}>Dịch sang tiếng Trung</h2>
+          <p className="muted">Đọc câu tiếng Việt, tự nói hoặc viết câu tiếng Trung ra giấy, rồi bấm để so với đáp án và nghe.</p>
+          <div className="list card">{l.translate.map((t, k) => <Translate key={k} t={t} n={k + 1} />)}</div>
+        </>
+      )}
+      {l.ask.length > 0 && (
+        <>
+          <h2>Luyện nói: trả lời câu hỏi</h2>
+          <p className="muted">Nghe câu hỏi rồi tự trả lời thành tiếng bằng tiếng Trung. Bấm tai nghe để luyện đọc câu hỏi và được chấm phát âm.</p>
+          <div className="list card">{l.ask.map((x) => <Sentence key={x[0]} x={x} showPy showVi />)}</div>
+        </>
+      )}
     </>
   );
 }
